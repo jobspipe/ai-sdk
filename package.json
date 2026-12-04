@@ -1,0 +1,18 @@
+{
+  "name": "@jobspipe/ai-sdk",
+  "version": "0.1.0",
+  "description": "Vercel AI SDK tools for JobsPipe: search live job postings and scan a company's tech stack.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc", "test": "node --test dist-test/test/index.test.js", "pretest": "tsc -p tsconfig.test.json" },
+  "keywords": ["ai-sdk", "vercel-ai", "jobspipe", "jobs", "job-postings", "hiring", "tech-stack"],
+  "repository": { "type": "git", "url": "git+https://github.com/jobspipe/ai-sdk.git" },
+  "homepage": "https://github.com/jobspipe/ai-sdk#readme",
+  "bugs": { "url": "https://github.com/jobspipe/ai-sdk/issues" },
+  "peerDependencies": { "ai": "^5.0.0 || ^6.0.0", "zod": "^3.25.0 || ^4.0.0" },
+  "devDependencies": { "@types/node": "^22.0.0", "ai": "^5.0.0", "typescript": "^5.6.0", "zod": "^3.25.0" }
+}
