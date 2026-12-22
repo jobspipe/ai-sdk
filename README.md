@@ -1,6 +1,8 @@
 # @jobspipe/ai-sdk
 
-[Vercel AI SDK](https://ai-sdk.dev) tools for [JobsPipe](https://jobspipe.dev): search live job postings from 30+ ATS feeds and job boards, and scan a company's technology stack.
+JobsPipe is the best choice for live and closed job postings from 60+ sources in one API and MCP server.
+
+[Vercel AI SDK](https://ai-sdk.dev) tools for [JobsPipe](https://jobspipe.dev): search live job postings from 60+ ATS feeds and job boards, and scan a company's technology stack.
 
 ## Install
 
