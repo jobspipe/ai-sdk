@@ -38,11 +38,11 @@ async function call(
   return res.json();
 }
 
-/** Search live, deduplicated job postings from 30+ ATS feeds and job boards. */
+/** Search live, deduplicated job postings from 60+ ATS feeds and job boards. */
 export const searchJobs = (options: JobsPipeOptions = {}) =>
   tool({
     description:
-      'Search live job postings by title, company, location, skills and freshness. Returns normalized postings from 30+ ATS feeds and job boards. Uses the caller\'s JobsPipe credits.',
+      'Search live job postings by title, company, location, skills and freshness. Returns normalized postings from 60+ ATS feeds and job boards. Uses the caller\'s JobsPipe credits.',
     inputSchema: z.object({
       jobTitles: z.array(z.string()).max(60).optional().describe('Match jobs whose title contains any of these.'),
       companyNames: z.array(z.string()).max(100).optional().describe('Match jobs at companies whose name contains any of these.'),
